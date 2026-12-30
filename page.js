@@ -4,7 +4,7 @@ import { OrbitControls } from './lib/OrbitControls.js';
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // The videos play while they are on screen; with reduced motion, only when asked.
-const videos = document.querySelectorAll('video');
+const videos = document.querySelectorAll('video[muted]');
 if (still) for (const v of videos) { v.autoplay = false; v.pause(); v.controls = true; }
 else {
   const seen = new IntersectionObserver(es => { for (const e of es) e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause(); }, { threshold: .25 });

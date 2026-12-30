@@ -14,7 +14,7 @@
 <body>
 <header><div>
   <a class="brand" href="#top"><img src="media/logo.png" alt="" width="30" height="30">RT-COSMIK</a>
-  <nav><a href="#film">Film</a><a href="#robot">Robot</a><a href="#hands">Hands</a><a href="#toolbox">Toolbox</a><a href="#how">Pipeline</a><a href="#accuracy">Validation</a></nav>
+  <nav><a href="#video">Film</a><a href="#robot">Robot</a><a href="#hands">Hands</a><a href="#toolbox">Toolbox</a><a href="#how">Pipeline</a><a href="#accuracy">Validation</a></nav>
   <a class="pill dark" href="https://github.com/Gepetto/rt-cosmik">Get the code</a>
 </div></header>
 
@@ -24,7 +24,7 @@
   <p class="lead">RT-COSMIK reconstructs a person's biomechanics and follows them through their workspace at 40&nbsp;fps, from ordinary webcams. For ergonomics, motion analysis and robots that share the space.</p>
   <p class="authors"><span><a href="https://maximesabbah.github.io/">Maxime Sabbah</a><sup>1</sup></span>, <span><a href="https://www.linkedin.com/in/kahina-chalabi-510815135/">Kahina Chalabi</a><sup>1</sup></span>, <span><a href="https://www.linkedin.com/in/mohamed-adjel-56a011141">Mohamed Adjel</a><sup>2</sup></span>, <span><a href="https://robotique.univ-toulouse.fr/rt-cosmik/">Mathilde Lalanne</a><sup>1</sup></span>, <span>Leslie Zhuye Lu<sup>3</sup></span>, <span><a href="https://haroldsoh.com/">Harold Soh</a><sup>3</sup></span>, <span><a href="https://github.com/nim65s">Guilhem Saurel</a><sup>1</sup></span>, <span><a href="https://www.laas.fr/fr/homepages/bwatier/">Bruno Watier</a><sup>1</sup></span>, <span><a href="https://ipal.cnrs.fr/vincent-bonnet-personal-page/">Vincent Bonnet</a><sup>1,4</sup></span></p>
   <p class="places"><span><sup>1</sup> LAAS-CNRS, Toulouse, France</span> <span><sup>2</sup> NaturalPad, Montpellier, France</span> <span><sup>3</sup> National University of Singapore</span> <span><sup>4</sup> Image and Pervasive Access Laboratory (IPAL), Singapore</span></p>
-  <p class="go"><a class="pill dark" href="#film">Watch the film</a><a class="pill" href="https://gepetto.github.io/rt-cosmik/">Read the documentation</a></p>
+  <p class="go"><a class="pill dark" href="#video">Watch the film</a><!-- The paper: put its HAL address in place of #paper, here and at the end of the page. --><a class="pill" href="#paper" title="Available soon">Read the paper</a><a class="pill" href="https://github.com/Gepetto/rt-cosmik">Get the code</a><a class="pill" href="https://gepetto.github.io/rt-cosmik/">Read the documentation</a></p>
   <div class="stage">
     <canvas id="stage" aria-label="A recorded person as RT-COSMIK's 3D model. Drag to turn it."></canvas>
     <div id="clips" role="group" aria-label="Recorded motion"></div>
@@ -83,6 +83,8 @@
     <li><video src="media/step3.mp4" poster="media/step3.jpg" muted loop playsinline></video><h3>Fuse the views</h3><p>The cameras' estimates become one set of 3D points.</p></li>
     <li><video src="media/step4.mp4" poster="media/step4.jpg" muted loop playsinline></video><h3>Fit the skeleton</h3><p>A model scaled to the person follows the points, within what joints can do.</p></li>
   </ol>
+  <video class="film" id="video" src="media/pipeline.mp4" poster="media/pipeline.jpg" preload="none" playsinline controls></video>
+  <p class="cap">The method in detail, with sound: networks, fusion, inverse kinematics, configuration, Python and ROS 2 interfaces (2 min 49 s).</p>
 </section>
 
 <section class="band" id="accuracy">
@@ -110,7 +112,7 @@ docker/run.sh
 ./rtcosmik sample
 ./rtcosmik offline --dataset data/comfi_sample \
     --participant 2112 --task RobotWelding</code></pre></div>
-  <p class="go"><a class="pill dark" href="https://gepetto.github.io/rt-cosmik/getting-started.html">Open the quick start</a><a class="pill" href="https://gepetto.github.io/rt-cosmik/own-cameras.html">Set up your own cameras</a></p>
+  <p class="go"><a class="pill dark" href="https://gepetto.github.io/rt-cosmik/getting-started.html">Open the quick start</a><a class="pill" href="https://gepetto.github.io/rt-cosmik/own-cameras.html">Set up your own cameras</a><a class="pill" href="#paper" title="Available soon">Read the paper</a><a class="pill" href="https://github.com/Gepetto/rt-cosmik">Get the code</a></p>
 </section>
 <p class="logos"><img src="media/laas.svg" alt="LAAS-CNRS"><img src="media/cnrs.svg" alt="CNRS"><img src="media/nus.png" alt="National University of Singapore"><img src="media/hercules.png" alt="HERCULES project"></p>
 </main>
